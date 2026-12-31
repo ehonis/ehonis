@@ -5,7 +5,7 @@ Check out [my site](https://ethanhonis.com), [Instagram](https://www.instagram.c
 ## Current Projects
 
 - **[Wall Pass](https://www.getwallpass.com)** (co-founder) — One climbing pass for a whole network of gyms. Check in at any partner gym for less than the door, and earn a free visit for climbing somewhere new each month
-- **[ticker](https://jointicker.com)** (founder, formerly Vertix) — Gamified climb tracking for sport climbing and bouldering. Every send earns XP, gems, levels and a spot on your gym's leaderboard
+- **[ticker](https://jointicker.com)** (founder) — Formerly Vertix. Gamified climb tracking for sport climbing and bouldering. Sends earn XP, gems, levels and a spot on your gym's leaderboard
 - **[Roomify](https://roomifystudio.com)** (founder) — Floor plans to furnished 3D homes. An AI designer furnishes every room in one of eight styles while you watch, with your own Claude, GPT or OpenRouter key
 
 ### SlopOS
@@ -23,5 +23,5 @@ Self-hosted, open source, and built for an audience of one (plus whoever I train
 ### Everything Else
 
 - **[Bombilla](https://github.com/ehonis/bombilla)** — A native Mac video editor my AI agent and I edit in together, in the same project at the same time. Every cut, look and graphic stays editable, and one undo takes back whatever the agent did
-- **[Krakatoa](https://github.com/ehonis/krakatoa)** — A self-hosted AI food log. Scan a barcode, snap a label, a receipt or the plate, or just say what you ate, and it weighs the day against what WHOOP says you burned
+- **[Krakatoa](https://github.com/ehonis/krakatoa)** — A self-hosted AI food log with a native iPhone app. Scan a barcode, snap a label, a receipt or the plate, or just say what you ate, and it weighs the day against what WHOOP says you burned
 - **[Sofle Choc Keymap](https://github.com/ehonis/Sofle-Choc-Keymap)** — My split keyboard layout
